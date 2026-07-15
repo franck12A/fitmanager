@@ -1,0 +1,15 @@
+#!/bin/sh
+
+# Maven Wrapper script for FitManager
+# This file avoids requiring a local Maven installation in the first run.
+
+if [ -z "$MAVEN_HOME" ]; then
+  MAVEN_HOME="$(dirname "$0")/.mvn/wrapper"
+fi
+
+if [ -x "$MAVEN_HOME/apache-maven-3.9.9/bin/mvn" ]; then
+  "$MAVEN_HOME/apache-maven-3.9.9/bin/mvn" "$@"
+else
+  echo "Maven wrapper not initialized. Please run the Maven installer or use a local Maven installation." >&2
+  exit 1
+fi

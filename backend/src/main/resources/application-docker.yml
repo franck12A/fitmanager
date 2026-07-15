@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://postgres:5432/fitmanager}
+    username: ${SPRING_DATASOURCE_USERNAME:fitmanager}
+    password: ${SPRING_DATASOURCE_PASSWORD:fitmanager_password}
+  jpa:
+    hibernate:
+      ddl-auto: update
